@@ -1,16 +1,10 @@
 <div align="center">
 
-# Rodrigo Campos
+<img src="assets/executive-banner.svg" width="100%" alt="Rodrigo Campos | Project, Program &amp; Portfolio Management Leadership | Engineering &amp; Technology Management" />
 
-**Project, Program & Portfolio Management Leadership**
+<img src="assets/credentials.svg" width="480" alt="PMP®, PMI-ACP®, PSM I®" />
 
-**Engineering & Technology Management**
-
-Complex Technology Programs · Digital Infrastructure · Telecommunications · Software & Systems Development
-
-PMP® · PMI-ACP® · PSM I®
-
-[Professional Portfolio](https://github.com/siriuscronus/portfolio) &nbsp; | &nbsp; [LinkedIn](https://www.linkedin.com/in/rodrigocamposni/)
+**[Professional Portfolio](https://github.com/siriuscronus/portfolio) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/rodrigocamposni/)**
 
 </div>
 
@@ -27,6 +21,9 @@ My professional background combines engineering management, fixed and mobile net
 | Professional experience | Delivery environment | Management approach |
 | :---: | :---: | :---: |
 | **20+ years** | **Multi-country programs** | **Predictive, Agile & Hybrid** |
+
+
+---
 
 ## Core Expertise
 
@@ -48,7 +45,7 @@ My professional background combines engineering management, fixed and mobile net
 | Network Planning & Design | Network Systems Integration |
 | Telecommunications Architecture | Telecommunications Strategic Planning |
 
-### ◈ Technology & Business Leadership
+### 🔷 Technology & Business Leadership
 
 | Strategy & products | Technology delivery |
 | --- | --- |
@@ -56,6 +53,9 @@ My professional background combines engineering management, fixed and mobile net
 | Product & Technical Program Management | Enterprise SaaS Delivery |
 | Business Analysis | Digital Transformation |
 | Software & Systems Development Management | Enterprise Technology Delivery |
+
+
+---
 
 ## Selected Work
 
@@ -65,6 +65,9 @@ My professional background combines engineering management, fixed and mobile net
 | [Sales & Inventory AI Agent](https://github.com/siriuscronus/sales-inventory-ai-agent) | Academic proof of concept using fictional data, with business tools, RAG and MCP |
 
 Explore the [executive case studies](https://github.com/siriuscronus/portfolio/tree/main/case-studies) for professional engagement context and scope.
+
+
+---
 
 ## Technology Development
 
@@ -79,6 +82,9 @@ My ongoing technical interests and development activities complement my establis
 
 [Agentic AI Laboratories](https://github.com/siriuscronus/agentic_ai_laboratories) is a fork of a third-party educational repository, included as a learning resource rather than an original product.
 
+
+---
+
 ## Private Technology & Innovation Initiatives
 
 Selected private technology initiatives, presented at a strategic level.
@@ -86,11 +92,14 @@ Selected private technology initiatives, presented at a strategic level.
 | Initiative | Strategic focus |
 | --- | --- |
 | 📡 **WaveNexus** | Strategic Engineering & Technology Development |
-| ◈ **Wysora** | Digital Product Innovation |
+| 🔷 **Wysora** | Digital Product Innovation |
 | 🌐 **Network AI Agent** | Applied AI & Digital Infrastructure |
 | ⚙️ **SiriusCronus AI Agent** | Intelligent Automation & Agentic Systems |
 
 > 🔒 Technical specifications, source code and internal documentation for these private repositories are not publicly disclosed here.
+
+
+---
 
 ## Certifications
 
