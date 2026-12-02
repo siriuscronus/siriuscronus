@@ -12,7 +12,7 @@ Digital Infrastructure · Telecommunications · Program & Portfolio Management
 
 ---
 
-[Professional Profile](#professional-profile) · [Core Expertise](#core-expertise) · [Selected Work](#selected-work) · [Technology Development](#technology-development) · [Certifications](#certifications)
+[Professional Profile](#professional-profile) · [Core Expertise](#core-expertise) · [Selected Work](#selected-work) · [Technology Development](#technology-development) · [Private Initiatives](#private-technology--innovation-initiatives) · [Certifications](#certifications)
 
 ## Professional Profile
 
@@ -53,6 +53,19 @@ My ongoing technical interests and development activities complement my establis
 | Technical experimentation | Python, APIs, SQL and MCP |
 
 [Agentic AI Laboratories](https://github.com/siriuscronus/agentic_ai_laboratories) is a fork of a third-party educational repository, included as a learning resource rather than an original product.
+
+## Private Technology & Innovation Initiatives
+
+Selected private technology initiatives, presented at a strategic level.
+
+| Initiative | Strategic focus |
+| --- | --- |
+| 📡 **WaveNexus** | Strategic Engineering & Technology Development |
+| ◈ **Wysora** | Digital Product Innovation |
+| 🌐 **Network AI Agent** | Applied AI & Digital Infrastructure |
+| ⚙️ **SiriusCronus AI Agent** | Intelligent Automation & Agentic Systems |
+
+> 🔒 Technical specifications, source code and internal documentation for these private repositories are not publicly disclosed here.
 
 ## Certifications
 
