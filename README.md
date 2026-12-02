@@ -19,7 +19,7 @@ Engineering and technology management professional with over 20 years of experie
 | Portfolio and Program Management | Digital Infrastructure and Telecommunications |
 | Product Management and Business Analysis | Cloud Computing and Solution Architecture |
 | Technology Strategy and Governance | AI Agents and Enterprise Automation |
-| Agile and Hybrid Delivery | DevOps, CI/CD and Systems Integration |
+| Agile and Hybrid Delivery | Systems Integration |
 
 ## Selected Repositories
 
@@ -39,7 +39,7 @@ These repositories represent areas of professional interest, experimentation and
 
 ## Tools & Technologies
 
-AWS · Python · SQL · REST APIs · GitHub · Jenkins · CI/CD · Generative AI · Agentic AI · Model Context Protocol (MCP)
+AWS · Python · SQL · REST APIs · GitHub · Generative AI · Agentic AI · Model Context Protocol (MCP)
 
 ## Professional Certifications
 
