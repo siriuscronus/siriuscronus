@@ -1,52 +1,71 @@
+<div align="center">
+
 # Rodrigo Campos
 
-### Engineering & Technology Leadership
-Digital Infrastructure · Cloud & AI · Technical Program & Product Management
+**Engineering & Technology Leadership**
 
-## About Me
+Digital Infrastructure · Telecommunications · Program & Portfolio Management
 
-Engineering and technology management professional with over 20 years of experience delivering complex telecommunications, IT and digital transformation initiatives across international markets. I connect business strategy, engineering and execution to deliver measurable business value.
+[Professional Portfolio](https://github.com/siriuscronus/portfolio) &nbsp; | &nbsp; [LinkedIn](https://www.linkedin.com/in/rodrigocamposni/) &nbsp; | &nbsp; [ResultCraft Hub](https://resultcrafthub.com)
 
-- 20+ years of professional experience
-- Approximately $220M in managed project portfolios
-- International experience across Latin America
-- PMP® · PMI-ACP® · PSM I®
+</div>
+
+---
+
+[Professional Profile](#professional-profile) · [Core Expertise](#core-expertise) · [Selected Work](#selected-work) · [Technology Development](#technology-development) · [Certifications](#certifications)
+
+## Professional Profile
+
+Engineering and technology management professional with over 20 years of experience across telecommunications, IT and digital transformation initiatives in Latin America. My work focuses on connecting engineering, business strategy and disciplined execution through program leadership, governance and systems integration.
+
+| Professional experience | Delivery environment | Management approach |
+| :---: | :---: | :---: |
+| **20+ years** | **Multi-country programs** | **Predictive, Agile & Hybrid** |
 
 ## Core Expertise
 
-| Leadership & Delivery | Technology & Engineering |
+| Engineering & Infrastructure | Leadership & Delivery |
 | --- | --- |
-| Portfolio and Program Management | Digital Infrastructure and Telecommunications |
-| Product Management and Business Analysis | Cloud Computing and Solution Architecture |
-| Technology Strategy and Governance | AI Agents and Enterprise Automation |
-| Agile and Hybrid Delivery | Systems Integration |
+| Telecommunications and network modernization | Program and portfolio management |
+| Digital infrastructure planning | PMO and delivery governance |
+| Telecommunications architecture | Risk, cost and stakeholder management |
+| Systems integration | Product management and business analysis |
+| Engineering and strategic consulting | Cross-functional delivery leadership |
 
-## Selected Repositories
+## Selected Work
 
-- [Professional Portfolio](https://github.com/siriuscronus/portfolio)
-- [Sales & Inventory AI Agent](https://github.com/siriuscronus/sales-inventory-ai-agent)
-- [Agentic AI Laboratories](https://github.com/siriuscronus/agentic_ai_laboratories)
+| Portfolio | Scope |
+| --- | --- |
+| [Executive & Engineering Portfolio](https://github.com/siriuscronus/portfolio) | Professional case studies, governance frameworks and technical leadership |
+| [Sales & Inventory AI Agent](https://github.com/siriuscronus/sales-inventory-ai-agent) | Academic proof of concept using fictional data, with business tools, RAG and MCP |
 
-These repositories represent areas of professional interest, experimentation and ongoing technical development. See each repository for its scope, implementation status and attribution.
+Explore the [executive case studies](https://github.com/siriuscronus/portfolio/tree/main/case-studies) for professional engagement context and scope.
 
-## Current Technology Focus
+## Technology Development
 
-- Enterprise AI agents and workflow automation
-- SaaS product discovery, validation and 0-to-1 development
-- Cloud-native solution architecture
-- Business intelligence and enterprise systems integration
-- AI-enabled telecommunications and digital infrastructure
+My ongoing technical interests and development activities complement my established engineering and management experience.
 
-## Tools & Technologies
+| Area | Focus |
+| --- | --- |
+| Cloud & enterprise systems | Cloud architecture concepts, SaaS delivery and integration |
+| Applied AI | Agentic workflows, retrieval-augmented generation and automation |
+| Product development | Product discovery, prototyping and SaaS concepts |
+| Technical experimentation | Python, APIs, SQL and MCP |
 
-AWS · Python · SQL · REST APIs · GitHub · Generative AI · Agentic AI · Model Context Protocol (MCP)
+[Agentic AI Laboratories](https://github.com/siriuscronus/agentic_ai_laboratories) is a fork of a third-party educational repository, included as a learning resource rather than an original product.
 
-## Professional Certifications
+## Certifications
 
-- Project Management Professional (PMP®)
-- PMI Agile Certified Practitioner (PMI-ACP®)
-- Professional Scrum Master I (PSM I®)
+| Credential | Issuing organization |
+| --- | --- |
+| PMP® — Project Management Professional | Project Management Institute |
+| PMI-ACP® — PMI Agile Certified Practitioner | Project Management Institute |
+| PSM I® — Professional Scrum Master I | Scrum.org |
 
-## Connect
+---
 
-[LinkedIn](https://www.linkedin.com/in/rodrigocamposni/) · [ResultCraft Hub](https://resultcrafthub.com)
+<div align="center">
+
+[Professional Portfolio](https://github.com/siriuscronus/portfolio) · [LinkedIn](https://www.linkedin.com/in/rodrigocamposni/)
+
+</div>
