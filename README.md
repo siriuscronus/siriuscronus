@@ -16,7 +16,9 @@
 
 Engineering and technology management executive with over 20 years of professional experience, including leadership of complex projects, programs and portfolios across telecommunications, digital infrastructure, information technology and software systems development.
 
-My professional background combines engineering management, fixed and mobile network planning and design, enterprise software and SaaS delivery, technology strategy, systems integration, portfolio governance and cross-functional delivery leadership.
+My professional background combines engineering management, fixed and mobile network planning and design, project and program management for enterprise software and SaaS delivery, technology strategy execution, systems integration, portfolio governance and cross-functional delivery leadership.
+
+My current technology development activities include AI-assisted software development, rapid prototyping, agentic AI and intelligent automation.
 
 | Professional experience | Delivery environment | Management approach |
 | :---: | :---: | :---: |
@@ -49,10 +51,10 @@ My professional background combines engineering management, fixed and mobile net
 
 | Strategy & products | Technology delivery |
 | --- | --- |
-| Technology Strategy & Consulting | Systems Integration |
-| Product & Technical Program Management | Enterprise SaaS Delivery |
+| Technology Strategy Execution & Consulting | Systems Integration |
+| Product & Technical Program Management | Enterprise SaaS Project & Delivery Management |
 | Business Analysis | Digital Transformation |
-| Software & Systems Development Management | Enterprise Technology Delivery |
+| Software & Systems Development Project Management | Enterprise Technology Delivery |
 
 
 ---
@@ -75,9 +77,10 @@ My ongoing technical interests and development activities complement my establis
 
 | Area | Focus |
 | --- | --- |
-| Cloud & enterprise systems | Cloud architecture concepts, SaaS delivery and integration |
+| Cloud & enterprise systems | Cloud architecture concepts and systems integration |
 | Applied AI | Agentic workflows, retrieval-augmented generation and automation |
-| Product development | Product discovery, prototyping and SaaS concepts |
+| Product development | Product discovery, rapid prototyping and SaaS concepts |
+| AI-assisted development | AI-driven software development and exploratory prototyping |
 | Technical experimentation | Python, APIs, SQL and MCP |
 
 [Agentic AI Laboratories](https://github.com/siriuscronus/agentic_ai_laboratories) is a fork of a third-party educational repository, included as a learning resource rather than an original product.
