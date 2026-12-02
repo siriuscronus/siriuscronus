@@ -6,7 +6,7 @@
 
 Fixed & Mobile Network Engineering · Digital Infrastructure · Program & Portfolio Management
 
-[Professional Portfolio](https://github.com/siriuscronus/portfolio) &nbsp; | &nbsp; [LinkedIn](https://www.linkedin.com/in/rodrigocamposni/) &nbsp; | &nbsp; [ResultCraft Hub](https://resultcrafthub.com)
+[Professional Portfolio](https://github.com/siriuscronus/portfolio) &nbsp; | &nbsp; [LinkedIn](https://www.linkedin.com/in/rodrigocamposni/)
 
 </div>
 
