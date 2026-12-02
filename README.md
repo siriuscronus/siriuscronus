@@ -2,9 +2,13 @@
 
 # Rodrigo Campos
 
-**Engineering & Technology Leadership**
+**Project, Program & Portfolio Management Leadership**
 
-Fixed & Mobile Network Engineering · Digital Infrastructure · Program & Portfolio Management
+**Engineering & Technology Management**
+
+Complex Technology Programs · Digital Infrastructure · Telecommunications · Systems Integration
+
+PMP® · PMI-ACP® · PSM I®
 
 [Professional Portfolio](https://github.com/siriuscronus/portfolio) &nbsp; | &nbsp; [LinkedIn](https://www.linkedin.com/in/rodrigocamposni/)
 
@@ -16,7 +20,7 @@ Fixed & Mobile Network Engineering · Digital Infrastructure · Program & Portfo
 
 ## Professional Profile
 
-Engineering and technology management professional with over 20 years of experience across telecommunications, IT and digital transformation initiatives in Latin America. My experience includes engineering, planning and design of fixed and mobile telecommunications networks. My work connects engineering, business strategy and disciplined execution through program leadership, governance and systems integration.
+Project, program and portfolio management professional with over 20 years of experience across telecommunications, IT, engineering and digital transformation in Latin America. My background combines leadership of complex, multi-country technology initiatives with fixed and mobile network engineering, planning and design. I focus on disciplined execution, delivery governance, stakeholder alignment, risk management and the integration of engineering and business objectives.
 
 | Professional experience | Delivery environment | Management approach |
 | :---: | :---: | :---: |
@@ -24,15 +28,31 @@ Engineering and technology management professional with over 20 years of experie
 
 ## Core Expertise
 
-| Engineering & Telecommunications | Program & Technology Leadership |
+### 📋 Project, Program & Portfolio Leadership
+
+| Core capabilities | Delivery & governance |
 | --- | --- |
-| Fixed & Mobile Network Engineering | Program & Portfolio Management |
-| Network Planning & Design | Telecommunications Project & Program Management |
-| Telecommunications Network Architecture | Engineering Management |
-| Digital Infrastructure Modernization | PMO & Delivery Governance |
-| Network Systems Integration | Technology Strategy & Consulting |
-| Broadband & Transport Networks | Product & Technical Program Management |
-| Telecommunications Strategic Planning | Risk, CAPEX & Stakeholder Management |
+| Complex Project & Program Management | PMO & Delivery Management |
+| Portfolio Management & Governance | Risk, CAPEX & Financial Governance |
+| Telecommunications Project & Program Management | Executive Stakeholder Management |
+| Cross-functional Delivery Leadership | Agile, Predictive & Hybrid Delivery |
+
+### 📡 Engineering & Digital Infrastructure
+
+| Engineering | Infrastructure |
+| --- | --- |
+| Engineering Management | Digital Infrastructure Modernization |
+| Fixed & Mobile Network Engineering | Broadband & Transport Networks |
+| Network Planning & Design | Network Systems Integration |
+| Telecommunications Architecture | Telecommunications Strategic Planning |
+
+### ◈ Technology & Business Leadership
+
+| Strategy & products | Technology delivery |
+| --- | --- |
+| Technology Strategy & Consulting | Systems Integration |
+| Product & Technical Program Management | Enterprise SaaS Delivery |
+| Business Analysis | Digital Transformation |
 
 ## Selected Work
 
