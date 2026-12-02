@@ -4,7 +4,7 @@
 
 **Engineering & Technology Leadership**
 
-Digital Infrastructure · Telecommunications · Program & Portfolio Management
+Fixed & Mobile Network Engineering · Digital Infrastructure · Program & Portfolio Management
 
 [Professional Portfolio](https://github.com/siriuscronus/portfolio) &nbsp; | &nbsp; [LinkedIn](https://www.linkedin.com/in/rodrigocamposni/) &nbsp; | &nbsp; [ResultCraft Hub](https://resultcrafthub.com)
 
@@ -16,7 +16,7 @@ Digital Infrastructure · Telecommunications · Program & Portfolio Management
 
 ## Professional Profile
 
-Engineering and technology management professional with over 20 years of experience across telecommunications, IT and digital transformation initiatives in Latin America. My work focuses on connecting engineering, business strategy and disciplined execution through program leadership, governance and systems integration.
+Engineering and technology management professional with over 20 years of experience across telecommunications, IT and digital transformation initiatives in Latin America. My experience includes engineering, planning and design of fixed and mobile telecommunications networks. My work connects engineering, business strategy and disciplined execution through program leadership, governance and systems integration.
 
 | Professional experience | Delivery environment | Management approach |
 | :---: | :---: | :---: |
@@ -24,13 +24,15 @@ Engineering and technology management professional with over 20 years of experie
 
 ## Core Expertise
 
-| Engineering & Infrastructure | Leadership & Delivery |
+| Engineering & Telecommunications | Program & Technology Leadership |
 | --- | --- |
-| Telecommunications and network modernization | Program and portfolio management |
-| Digital infrastructure planning | PMO and delivery governance |
-| Telecommunications architecture | Risk, cost and stakeholder management |
-| Systems integration | Product management and business analysis |
-| Engineering and strategic consulting | Cross-functional delivery leadership |
+| Fixed & Mobile Network Engineering | Program & Portfolio Management |
+| Network Planning & Design | Telecommunications Project & Program Management |
+| Telecommunications Network Architecture | Engineering Management |
+| Digital Infrastructure Modernization | PMO & Delivery Governance |
+| Network Systems Integration | Technology Strategy & Consulting |
+| Broadband & Transport Networks | Product & Technical Program Management |
+| Telecommunications Strategic Planning | Risk, CAPEX & Stakeholder Management |
 
 ## Selected Work
 
