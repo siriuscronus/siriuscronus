@@ -6,7 +6,7 @@
 
 **Engineering & Technology Management**
 
-Complex Technology Programs · Digital Infrastructure · Telecommunications · Systems Integration
+Complex Technology Programs · Digital Infrastructure · Telecommunications · Software & Systems Development
 
 PMP® · PMI-ACP® · PSM I®
 
@@ -20,7 +20,9 @@ PMP® · PMI-ACP® · PSM I®
 
 ## Professional Profile
 
-Project, program and portfolio management professional with over 20 years of experience across telecommunications, IT, engineering and digital transformation in Latin America. My background combines leadership of complex, multi-country technology initiatives with fixed and mobile network engineering, planning and design. I focus on disciplined execution, delivery governance, stakeholder alignment, risk management and the integration of engineering and business objectives.
+Engineering and technology management executive with over 20 years of professional experience, including leadership of complex projects, programs and portfolios across telecommunications, digital infrastructure, information technology and software systems development.
+
+My professional background combines engineering management, fixed and mobile network planning and design, enterprise software and SaaS delivery, technology strategy, systems integration, portfolio governance and cross-functional delivery leadership.
 
 | Professional experience | Delivery environment | Management approach |
 | :---: | :---: | :---: |
@@ -53,6 +55,7 @@ Project, program and portfolio management professional with over 20 years of exp
 | Technology Strategy & Consulting | Systems Integration |
 | Product & Technical Program Management | Enterprise SaaS Delivery |
 | Business Analysis | Digital Transformation |
+| Software & Systems Development Management | Enterprise Technology Delivery |
 
 ## Selected Work
 
