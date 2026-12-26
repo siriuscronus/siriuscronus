@@ -2,7 +2,7 @@
 
 <img src="assets/executive-banner.svg" width="100%" alt="Rodrigo Campos | Project, Program &amp; Portfolio Management Leadership | Engineering &amp; Technology Management" />
 
-<img src="assets/credentials.svg" width="840" alt="MBA, MSc, PMP, PMI-ACP, PSM-I, CLLMSP, CLLMSE" />
+<img src="assets/credentials-v2.svg" width="840" alt="MBA, MSc, PMP, PMI-ACP, PSM-I, CLLMSP, CLLMSE" />
 
 **[Professional Portfolio](https://github.com/siriuscronus/portfolio) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/rodrigocamposni/)**
 
