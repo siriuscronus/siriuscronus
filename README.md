@@ -111,6 +111,13 @@ Selected private technology initiatives, presented at a strategic level.
 | PMP® — Project Management Professional | Project Management Institute |
 | PMI-ACP® — PMI Agile Certified Practitioner | Project Management Institute |
 | PSM I® — Professional Scrum Master I | Scrum.org |
+| AI Security & Governance Certification | Securiti AI |
+| Academy Accreditation - Generative AI Fundamentals | Databricks |
+| Certified LLM Security Expert (CLLMSE) | Red Team Leaders |
+| Certified LLM Security Professional (CLLMSP) | Red Team Leaders |
+| Agentic AI Certified Foundations Associate | Oracle |
+| Procore Certified: Project Manager (Project Management) | Procore Technologies |
+| Procore Certified: Project Manager (Core Tools) | Procore Technologies |
 
 ---
 
